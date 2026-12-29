@@ -5,6 +5,7 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { onAuthStateChanged, type User as FirebaseUser } from 'firebase/auth';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import {
   AlertCircle,
   Calendar,
@@ -1443,6 +1444,7 @@ export default function App() {
       />
 
       <ToastBanner toast={toast} onDismiss={() => setToast(null)} />
+      <SpeedInsights />
     </div>
   );
 }
