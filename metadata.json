@@ -1,0 +1,6 @@
+{
+  "name": "GymSaaS Coach Studio",
+  "description": "Multi-role gym coaching platform for building workout plans, uploading form demonstration videos, assigning programs to clients, and managing memberships and classes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

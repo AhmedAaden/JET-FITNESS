@@ -1,0 +1,444 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 9856 >>
+stream
+0.75 w 0.059 0.090 0.165 rg 0.00 680.00 612.00 112.00 re f
+0.75 w 0.086 0.639 0.290 rg 0.00 676.00 612.00 4.00 re f
+BT /F2 7.6 Tf 0.290 0.871 0.502 rg 40.00 764.07 Td (PROJECT DELIVERY REPORT  |  DECEMBER 26, 2026) Tj ET
+BT /F2 26.0 Tf 1.000 1.000 1.000 rg 40.00 733.72 Td (JET FITNESS) Tj ET
+BT /F1 11.0 Tf 0.796 0.835 0.882 rg 40.00 712.42 Td (Full-Stack Coaching Studio, Role-Based Portal & Public Ads Website) Tj ET
+BT /F1 7.8 Tf 0.580 0.639 0.722 rg 40.00 695.92 Td (Location: London   |   Database: PostgreSQL \(Cloud SQL europe-west2\)   |   Auth: Firebase Google Sign-In) Tj ET
+BT /F2 7.8 Tf 0.086 0.639 0.290 rg 40.00 653.92 Td (01) Tj ET
+BT /F2 11.5 Tf 0.059 0.090 0.165 rg 60.00 653.03 Td (Executive Summary) Tj ET
+0.80 w 0.886 0.910 0.941 RG 40.00 647.00 m 572.00 647.00 l S
+BT /F1 8.6 Tf 0.200 0.255 0.333 rg 40.00 632.29 Td (JET FITNESS has been built as a complete, production-ready web platform covering coach-to-client workout) Tj ET
+BT /F1 8.6 Tf 0.200 0.255 0.333 rg 40.00 620.09 Td (programming, real demonstration video uploads with HTTP range streaming, member management, class) Tj ET
+BT /F1 8.6 Tf 0.200 0.255 0.333 rg 40.00 607.89 Td (scheduling, QR check-in, role-based access control \(Admin, Coach, Client\), and a public-facing website) Tj ET
+BT /F1 8.6 Tf 0.200 0.255 0.333 rg 40.00 595.69 Td (showcasing gym promotions, services, and memberships.) Tj ET
+0.75 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 40.00 534.20 125.50 48.00 re B
+BT /F2 16.0 Tf 0.059 0.090 0.165 rg 50.00 562.72 Td (15) Tj ET
+BT /F2 8.0 Tf 0.086 0.639 0.290 rg 50.00 549.96 Td (PostgreSQL Tables) Tj ET
+BT /F1 6.9 Tf 0.392 0.455 0.545 rg 50.00 539.82 Td (Cloud SQL europe-west2) Tj ET
+0.75 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 175.50 534.20 125.50 48.00 re B
+BT /F2 16.0 Tf 0.059 0.090 0.165 rg 185.50 562.72 Td (3) Tj ET
+BT /F2 8.0 Tf 0.086 0.639 0.290 rg 185.50 549.96 Td (Access Portals) Tj ET
+BT /F1 6.9 Tf 0.392 0.455 0.545 rg 185.50 539.82 Td (Admin, Coach & Client) Tj ET
+0.75 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 311.00 534.20 125.50 48.00 re B
+BT /F2 16.0 Tf 0.059 0.090 0.165 rg 321.00 562.72 Td (10) Tj ET
+BT /F2 8.0 Tf 0.086 0.639 0.290 rg 321.00 549.96 Td (RBAC Permissions) Tj ET
+BT /F1 6.9 Tf 0.392 0.455 0.545 rg 321.00 539.82 Td (Editable Live Matrix) Tj ET
+0.75 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 446.50 534.20 125.50 48.00 re B
+BT /F2 16.0 Tf 0.059 0.090 0.165 rg 456.50 562.72 Td (3) Tj ET
+BT /F2 8.0 Tf 0.086 0.639 0.290 rg 456.50 549.96 Td (Active Starter Ads) Tj ET
+BT /F1 6.9 Tf 0.392 0.455 0.545 rg 456.50 539.82 Td (Live on Public Website) Tj ET
+BT /F2 7.8 Tf 0.086 0.639 0.290 rg 40.00 514.12 Td (02) Tj ET
+BT /F2 11.5 Tf 0.059 0.090 0.165 rg 60.00 513.23 Td (Platform Modules & Features Delivered) Tj ET
+0.80 w 0.886 0.910 0.941 RG 40.00 507.20 m 572.00 507.20 l S
+0.70 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 435.20 261.00 64.00 re B
+0.75 w 0.086 0.639 0.290 rg 40.00 435.20 2.50 64.00 re f
+BT /F2 8.7 Tf 0.059 0.090 0.165 rg 51.00 485.41 Td (Coach Video Library & Uploads) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 51.00 473.43 Td (Direct MP4, WebM, MOV, M4V, MKV, and OGG uploads up) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 51.00 463.23 Td (to 50 MB with custom posters, muscle tags, coaching) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 51.00 453.03 Td (cues, timestamp checkpoints, and signed HTTP 206) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 51.00 442.83 Td (streaming.) Tj ET
+0.70 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 311.00 435.20 261.00 64.00 re B
+0.75 w 0.086 0.639 0.290 rg 311.00 435.20 2.50 64.00 re f
+BT /F2 8.7 Tf 0.059 0.090 0.165 rg 322.00 485.41 Td (Workout Plan Builder & Assignments) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 322.00 473.43 Td (Multi-day builder with linked videos, sets, reps,) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 322.00 463.23 Td (tempo, rest timers, target RPE/load, coach notes,) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 322.00 453.03 Td (draft/published states, and batch assignment to) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 322.00 442.83 Td (clients.) Tj ET
+0.70 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 363.20 261.00 64.00 re B
+0.75 w 0.086 0.639 0.290 rg 40.00 363.20 2.50 64.00 re f
+BT /F2 8.7 Tf 0.059 0.090 0.165 rg 51.00 413.41 Td (Client Workout Player) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 51.00 401.43 Td (Interactive split player with slow-motion replay) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 51.00 391.23 Td (\(0.5x to 1.25x\), rep looping, clickable form) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 51.00 381.03 Td (checkpoints, live set logging, and inline partner) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 51.00 370.83 Td (offers.) Tj ET
+0.70 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 311.00 363.20 261.00 64.00 re B
+0.75 w 0.086 0.639 0.290 rg 311.00 363.20 2.50 64.00 re f
+BT /F2 8.7 Tf 0.059 0.090 0.165 rg 322.00 413.41 Td (Public Website \(About, Services & Ads\)) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 322.00 401.43 Td (Visitor-accessible JET FITNESS site with sticky) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 322.00 391.23 Td (navbar \(About Us, Services, Offers, Memberships,) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 322.00 381.03 Td (Classes\), hero ad spotlight, category filters, and) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 322.00 370.83 Td (promo copy.) Tj ET
+0.70 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 291.20 261.00 64.00 re B
+0.75 w 0.086 0.639 0.290 rg 40.00 291.20 2.50 64.00 re f
+BT /F2 8.7 Tf 0.059 0.090 0.165 rg 51.00 341.41 Td (Ads & Promotions Manager) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 51.00 329.43 Td (Coach/Admin workspace to publish, edit, pause, or) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 51.00 319.23 Td (delete ads, upload banner photos \(up to 5 MB\),) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 51.00 309.03 Td (choose placements, set expiry dates, and track) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 51.00 298.83 Td (clicks.) Tj ET
+0.70 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 311.00 291.20 261.00 64.00 re B
+0.75 w 0.086 0.639 0.290 rg 311.00 291.20 2.50 64.00 re f
+BT /F2 8.7 Tf 0.059 0.090 0.165 rg 322.00 341.41 Td (Role-Based Login & Access Control) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 322.00 329.43 Td (Dedicated Client, Coach, and Admin sign-in portal) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 322.00 319.23 Td (backed by server-verified permissions, owner lockout) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 322.00 309.03 Td (safeguard, live matrix editing, and safe view) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 322.00 298.83 Td (preview.) Tj ET
+0.70 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 219.20 261.00 64.00 re B
+0.75 w 0.086 0.639 0.290 rg 40.00 219.20 2.50 64.00 re f
+BT /F2 8.7 Tf 0.059 0.090 0.165 rg 51.00 269.41 Td (Clients, Memberships & Billing Ledger) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 51.00 257.43 Td (Member roster with goals and active plans, Basic/Pro) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 51.00 247.23 Td (Coaching/Elite tiers, subscription ledger, and) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 51.00 237.03 Td (1-click renew, pause, or resume controls.) Tj ET
+0.70 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 311.00 219.20 261.00 64.00 re B
+0.75 w 0.086 0.639 0.290 rg 311.00 219.20 2.50 64.00 re f
+BT /F2 8.7 Tf 0.059 0.090 0.165 rg 322.00 269.41 Td (Group Classes & QR Check-In) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 322.00 257.43 Td (Weekly class schedule with capacity limits and) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 322.00 247.23 Td (booking toggles, paired with member QR pass) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 322.00 237.03 Td (generation and instant attendance logging.) Tj ET
+BT /F2 7.8 Tf 0.086 0.639 0.290 rg 40.00 193.12 Td (03) Tj ET
+BT /F2 11.5 Tf 0.059 0.090 0.165 rg 60.00 192.23 Td (Technology Stack & Infrastructure) Tj ET
+0.80 w 0.886 0.910 0.941 RG 40.00 186.20 m 572.00 186.20 l S
+0.45 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 40.00 159.20 532.00 19.00 re B
+BT /F2 7.9 Tf 0.059 0.090 0.165 rg 50.00 166.54 Td (Frontend) Tj ET
+BT /F1 7.8 Tf 0.200 0.255 0.333 rg 158.00 166.62 Td (React 19, TypeScript, Vite 8, Tailwind CSS v4, Lucide Icons, qrcode.react) Tj ET
+0.45 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 140.20 532.00 19.00 re B
+BT /F2 7.9 Tf 0.059 0.090 0.165 rg 50.00 147.54 Td (Backend API) Tj ET
+BT /F1 7.8 Tf 0.200 0.255 0.333 rg 158.00 147.62 Td (Node.js + Express 4 \(server.ts\), Multer file uploads, Zod request validation) Tj ET
+0.45 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 40.00 121.20 532.00 19.00 re B
+BT /F2 7.9 Tf 0.059 0.090 0.165 rg 50.00 128.54 Td (Database & ORM) Tj ET
+BT /F1 7.8 Tf 0.200 0.255 0.333 rg 158.00 128.62 Td (Google Cloud SQL PostgreSQL \(ai-studio-c6ea77c6, europe-west2\) + Drizzle ORM) Tj ET
+0.45 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 102.20 532.00 19.00 re B
+BT /F2 7.9 Tf 0.059 0.090 0.165 rg 50.00 109.54 Td (Authentication) Tj ET
+BT /F1 7.8 Tf 0.200 0.255 0.333 rg 158.00 109.62 Td (Firebase Authentication \(Google Sign-In\) + Firebase Admin token verification) Tj ET
+0.45 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 40.00 83.20 532.00 19.00 re B
+BT /F2 7.9 Tf 0.059 0.090 0.165 rg 50.00 90.54 Td (Media Storage) Tj ET
+BT /F1 7.8 Tf 0.200 0.255 0.333 rg 158.00 90.62 Td (Server-side uploads/videos \(HMAC-signed 206 streams\) & uploads/ads banners) Tj ET
+0.45 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 64.20 532.00 19.00 re B
+BT /F2 7.9 Tf 0.059 0.090 0.165 rg 50.00 71.54 Td (Typography) Tj ET
+BT /F1 7.8 Tf 0.200 0.255 0.333 rg 158.00 71.62 Td (Plus Jakarta Sans \(display\), DM Sans \(UI body\), JetBrains Mono \(tabular numbers\)) Tj ET
+0.60 w 0.886 0.910 0.941 RG 40.00 36.00 m 572.00 36.00 l S
+BT /F1 7.5 Tf 0.392 0.455 0.545 rg 40.00 21.15 Td (JET FITNESS  |  Project Delivery & Platform Summary) Tj ET
+BT /F2 7.5 Tf 0.278 0.333 0.412 rg 529.10 21.15 Td (Page 1 of 3) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 12656 >>
+stream
+0.75 w 0.059 0.090 0.165 rg 0.00 750.00 612.00 42.00 re f
+0.75 w 0.086 0.639 0.290 rg 0.00 747.00 612.00 3.00 re f
+BT /F2 11.5 Tf 1.000 1.000 1.000 rg 40.00 769.03 Td (JET FITNESS) Tj ET
+BT /F1 8.2 Tf 0.796 0.835 0.882 rg 363.06 769.60 Td (Access Control, Database Schema & Live Promotions) Tj ET
+BT /F2 7.8 Tf 0.086 0.639 0.290 rg 40.00 725.92 Td (04) Tj ET
+BT /F2 11.5 Tf 0.059 0.090 0.165 rg 60.00 725.03 Td (Role & Privilege Matrix \(Editable in Roles & Access\)) Tj ET
+0.80 w 0.886 0.910 0.941 RG 40.00 719.00 m 572.00 719.00 l S
+0.75 w 0.059 0.090 0.165 rg 40.00 693.00 532.00 18.00 re f
+BT /F2 7.6 Tf 1.000 1.000 1.000 rg 48.00 700.07 Td (Permission Key) Tj ET
+BT /F2 7.6 Tf 1.000 1.000 1.000 rg 190.00 700.07 Td (Capability) Tj ET
+BT /F2 7.6 Tf 1.000 1.000 1.000 rg 391.00 700.07 Td (Admin) Tj ET
+BT /F2 7.6 Tf 1.000 1.000 1.000 rg 461.00 700.07 Td (Coach) Tj ET
+BT /F2 7.6 Tf 1.000 1.000 1.000 rg 526.00 700.07 Td (Client) Tj ET
+0.40 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 676.00 532.00 17.00 re B
+BT /F3 7.2 Tf 0.059 0.090 0.165 rg 48.00 682.58 Td (manage_roles) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 190.00 682.43 Td (Assign staff roles & edit permissions) Tj ET
+BT /F2 7.6 Tf 0.086 0.639 0.290 rg 397.00 682.27 Td (Yes) Tj ET
+BT /F1 7.6 Tf 0.580 0.639 0.722 rg 467.00 682.27 Td (-) Tj ET
+BT /F1 7.6 Tf 0.580 0.639 0.722 rg 532.00 682.27 Td (-) Tj ET
+0.40 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 40.00 659.00 532.00 17.00 re B
+BT /F3 7.2 Tf 0.059 0.090 0.165 rg 48.00 665.58 Td (view_analytics) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 190.00 665.43 Td (Dashboard KPIs & attendance logs) Tj ET
+BT /F2 7.6 Tf 0.086 0.639 0.290 rg 397.00 665.27 Td (Yes) Tj ET
+BT /F2 7.6 Tf 0.086 0.639 0.290 rg 467.00 665.27 Td (Yes) Tj ET
+BT /F1 7.6 Tf 0.580 0.639 0.722 rg 532.00 665.27 Td (-) Tj ET
+0.40 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 642.00 532.00 17.00 re B
+BT /F3 7.2 Tf 0.059 0.090 0.165 rg 48.00 648.58 Td (upload_videos) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 190.00 648.43 Td (Upload, replace & delete form videos) Tj ET
+BT /F2 7.6 Tf 0.086 0.639 0.290 rg 397.00 648.27 Td (Yes) Tj ET
+BT /F2 7.6 Tf 0.086 0.639 0.290 rg 467.00 648.27 Td (Yes) Tj ET
+BT /F1 7.6 Tf 0.580 0.639 0.722 rg 532.00 648.27 Td (-) Tj ET
+0.40 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 40.00 625.00 532.00 17.00 re B
+BT /F3 7.2 Tf 0.059 0.090 0.165 rg 48.00 631.58 Td (manage_plans) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 190.00 631.43 Td (Build, edit & assign workout plans) Tj ET
+BT /F2 7.6 Tf 0.086 0.639 0.290 rg 397.00 631.27 Td (Yes) Tj ET
+BT /F2 7.6 Tf 0.086 0.639 0.290 rg 467.00 631.27 Td (Yes) Tj ET
+BT /F1 7.6 Tf 0.580 0.639 0.722 rg 532.00 631.27 Td (-) Tj ET
+0.40 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 608.00 532.00 17.00 re B
+BT /F3 7.2 Tf 0.059 0.090 0.165 rg 48.00 614.58 Td (manage_clients) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 190.00 614.43 Td (Add clients & edit training goals) Tj ET
+BT /F2 7.6 Tf 0.086 0.639 0.290 rg 397.00 614.27 Td (Yes) Tj ET
+BT /F2 7.6 Tf 0.086 0.639 0.290 rg 467.00 614.27 Td (Yes) Tj ET
+BT /F1 7.6 Tf 0.580 0.639 0.722 rg 532.00 614.27 Td (-) Tj ET
+0.40 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 40.00 591.00 532.00 17.00 re B
+BT /F3 7.2 Tf 0.059 0.090 0.165 rg 48.00 597.58 Td (manage_memberships) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 190.00 597.43 Td (Renew, pause & resume memberships) Tj ET
+BT /F2 7.6 Tf 0.086 0.639 0.290 rg 397.00 597.27 Td (Yes) Tj ET
+BT /F1 7.6 Tf 0.580 0.639 0.722 rg 467.00 597.27 Td (-) Tj ET
+BT /F1 7.6 Tf 0.580 0.639 0.722 rg 532.00 597.27 Td (-) Tj ET
+0.40 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 574.00 532.00 17.00 re B
+BT /F3 7.2 Tf 0.059 0.090 0.165 rg 48.00 580.58 Td (manage_classes) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 190.00 580.43 Td (Create group classes & set capacity) Tj ET
+BT /F2 7.6 Tf 0.086 0.639 0.290 rg 397.00 580.27 Td (Yes) Tj ET
+BT /F2 7.6 Tf 0.086 0.639 0.290 rg 467.00 580.27 Td (Yes) Tj ET
+BT /F1 7.6 Tf 0.580 0.639 0.722 rg 532.00 580.27 Td (-) Tj ET
+0.40 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 40.00 557.00 532.00 17.00 re B
+BT /F3 7.2 Tf 0.059 0.090 0.165 rg 48.00 563.58 Td (manage_ads) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 190.00 563.43 Td (Create, edit, pause & delete ads) Tj ET
+BT /F2 7.6 Tf 0.086 0.639 0.290 rg 397.00 563.27 Td (Yes) Tj ET
+BT /F2 7.6 Tf 0.086 0.639 0.290 rg 467.00 563.27 Td (Yes) Tj ET
+BT /F1 7.6 Tf 0.580 0.639 0.722 rg 532.00 563.27 Td (-) Tj ET
+0.40 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 540.00 532.00 17.00 re B
+BT /F3 7.2 Tf 0.059 0.090 0.165 rg 48.00 546.58 Td (book_classes) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 190.00 546.43 Td (Reserve classes & QR gym check-in) Tj ET
+BT /F2 7.6 Tf 0.086 0.639 0.290 rg 397.00 546.27 Td (Yes) Tj ET
+BT /F2 7.6 Tf 0.086 0.639 0.290 rg 467.00 546.27 Td (Yes) Tj ET
+BT /F2 7.6 Tf 0.086 0.639 0.290 rg 532.00 546.27 Td (Yes) Tj ET
+0.40 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 40.00 523.00 532.00 17.00 re B
+BT /F3 7.2 Tf 0.059 0.090 0.165 rg 48.00 529.58 Td (log_workouts) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 190.00 529.43 Td (Watch videos & log completed sets) Tj ET
+BT /F2 7.6 Tf 0.086 0.639 0.290 rg 397.00 529.27 Td (Yes) Tj ET
+BT /F2 7.6 Tf 0.086 0.639 0.290 rg 467.00 529.27 Td (Yes) Tj ET
+BT /F2 7.6 Tf 0.086 0.639 0.290 rg 532.00 529.27 Td (Yes) Tj ET
+BT /F2 7.8 Tf 0.086 0.639 0.290 rg 40.00 501.92 Td (05) Tj ET
+BT /F2 11.5 Tf 0.059 0.090 0.165 rg 60.00 501.03 Td (Database Schema \(15 Live PostgreSQL Tables\)) Tj ET
+0.80 w 0.886 0.910 0.941 RG 40.00 495.00 m 572.00 495.00 l S
+0.75 w 0.059 0.090 0.165 rg 40.00 469.00 532.00 18.00 re f
+BT /F2 7.6 Tf 1.000 1.000 1.000 rg 48.00 476.07 Td (Table Name) Tj ET
+BT /F2 7.6 Tf 1.000 1.000 1.000 rg 190.00 476.07 Td (Purpose) Tj ET
+BT /F2 7.6 Tf 1.000 1.000 1.000 rg 514.58 476.07 Td (Current Rows) Tj ET
+0.40 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 453.00 532.00 16.00 re B
+BT /F3 7.1 Tf 0.059 0.090 0.165 rg 48.00 459.16 Td (gyms) Tj ET
+BT /F1 7.3 Tf 0.278 0.333 0.412 rg 190.00 459.01 Td (Multi-tenant club record \(JET FITNESS, London\)) Tj ET
+BT /F2 7.5 Tf 0.059 0.090 0.165 rg 556.10 458.85 Td (1) Tj ET
+0.40 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 40.00 437.00 532.00 16.00 re B
+BT /F3 7.1 Tf 0.059 0.090 0.165 rg 48.00 443.16 Td (users) Tj ET
+BT /F1 7.3 Tf 0.278 0.333 0.412 rg 190.00 443.01 Td (Authenticated staff & clients \(role, is_owner, goals\)) Tj ET
+BT /F2 7.5 Tf 0.059 0.090 0.165 rg 556.10 442.85 Td (1) Tj ET
+0.40 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 421.00 532.00 16.00 re B
+BT /F3 7.1 Tf 0.059 0.090 0.165 rg 48.00 427.16 Td (role_permissions) Tj ET
+BT /F1 7.3 Tf 0.278 0.333 0.412 rg 190.00 427.01 Td (Per-gym JSONB permission matrix for Admin/Coach/Client) Tj ET
+BT /F2 7.5 Tf 0.059 0.090 0.165 rg 556.10 426.85 Td (3) Tj ET
+0.40 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 40.00 405.00 532.00 16.00 re B
+BT /F3 7.1 Tf 0.059 0.090 0.165 rg 48.00 411.16 Td (gym_ads) Tj ET
+BT /F1 7.3 Tf 0.278 0.333 0.412 rg 190.00 411.01 Td (Public website & client-player ads, promo codes, clicks) Tj ET
+BT /F2 7.5 Tf 0.059 0.090 0.165 rg 556.10 410.85 Td (3) Tj ET
+0.40 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 389.00 532.00 16.00 re B
+BT /F3 7.1 Tf 0.059 0.090 0.165 rg 48.00 395.16 Td (video_assets) Tj ET
+BT /F1 7.3 Tf 0.278 0.333 0.412 rg 190.00 395.01 Td (Uploaded MP4/WebM/MOV clips, posters, cues & markers) Tj ET
+BT /F2 7.5 Tf 0.059 0.090 0.165 rg 556.10 394.85 Td (1) Tj ET
+0.40 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 40.00 373.00 532.00 16.00 re B
+BT /F3 7.1 Tf 0.059 0.090 0.165 rg 48.00 379.16 Td (workout_plans) Tj ET
+BT /F1 7.3 Tf 0.278 0.333 0.412 rg 190.00 379.01 Td (Multi-week training plan headers \(draft/published\)) Tj ET
+BT /F1 7.5 Tf 0.580 0.639 0.722 rg 556.10 378.85 Td (0) Tj ET
+0.40 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 357.00 532.00 16.00 re B
+BT /F3 7.1 Tf 0.059 0.090 0.165 rg 48.00 363.16 Td (plan_days) Tj ET
+BT /F1 7.3 Tf 0.278 0.333 0.412 rg 190.00 363.01 Td (Ordered training days inside each workout plan) Tj ET
+BT /F1 7.5 Tf 0.580 0.639 0.722 rg 556.10 362.85 Td (0) Tj ET
+0.40 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 40.00 341.00 532.00 16.00 re B
+BT /F3 7.1 Tf 0.059 0.090 0.165 rg 48.00 347.16 Td (plan_exercises) Tj ET
+BT /F1 7.3 Tf 0.278 0.333 0.412 rg 190.00 347.01 Td (Exercises linked to videos, sets, reps, tempo & rest) Tj ET
+BT /F1 7.5 Tf 0.580 0.639 0.722 rg 556.10 346.85 Td (0) Tj ET
+0.40 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 325.00 532.00 16.00 re B
+BT /F3 7.1 Tf 0.059 0.090 0.165 rg 48.00 331.16 Td (client_assignments) Tj ET
+BT /F1 7.3 Tf 0.278 0.333 0.412 rg 190.00 331.01 Td (Assigned workout plans per client with start date) Tj ET
+BT /F1 7.5 Tf 0.580 0.639 0.722 rg 556.10 330.85 Td (0) Tj ET
+0.40 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 40.00 309.00 532.00 16.00 re B
+BT /F3 7.1 Tf 0.059 0.090 0.165 rg 48.00 315.16 Td (workout_logs) Tj ET
+BT /F1 7.3 Tf 0.278 0.333 0.412 rg 190.00 315.01 Td (Client logged sets, weights, reps & form notes) Tj ET
+BT /F1 7.5 Tf 0.580 0.639 0.722 rg 556.10 314.85 Td (0) Tj ET
+0.40 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 293.00 532.00 16.00 re B
+BT /F3 7.1 Tf 0.059 0.090 0.165 rg 48.00 299.16 Td (membership_plans) Tj ET
+BT /F1 7.3 Tf 0.278 0.333 0.412 rg 190.00 299.01 Td (Membership tiers \(Basic, Pro Coaching, Elite\)) Tj ET
+BT /F1 7.5 Tf 0.580 0.639 0.722 rg 556.10 298.85 Td (0) Tj ET
+0.40 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 40.00 277.00 532.00 16.00 re B
+BT /F3 7.1 Tf 0.059 0.090 0.165 rg 48.00 283.16 Td (subscriptions) Tj ET
+BT /F1 7.3 Tf 0.278 0.333 0.412 rg 190.00 283.01 Td (Member billing cycle status, dates & auto-renew) Tj ET
+BT /F1 7.5 Tf 0.580 0.639 0.722 rg 556.10 282.85 Td (0) Tj ET
+0.40 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 261.00 532.00 16.00 re B
+BT /F3 7.1 Tf 0.059 0.090 0.165 rg 48.00 267.16 Td (gym_classes) Tj ET
+BT /F1 7.3 Tf 0.278 0.333 0.412 rg 190.00 267.01 Td (Weekly group class schedule, room & capacity) Tj ET
+BT /F1 7.5 Tf 0.580 0.639 0.722 rg 556.10 266.85 Td (0) Tj ET
+0.40 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 40.00 245.00 532.00 16.00 re B
+BT /F3 7.1 Tf 0.059 0.090 0.165 rg 48.00 251.16 Td (class_bookings) Tj ET
+BT /F1 7.3 Tf 0.278 0.333 0.412 rg 190.00 251.01 Td (Unique member reservations per class session) Tj ET
+BT /F1 7.5 Tf 0.580 0.639 0.722 rg 556.10 250.85 Td (0) Tj ET
+0.40 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 229.00 532.00 16.00 re B
+BT /F3 7.1 Tf 0.059 0.090 0.165 rg 48.00 235.16 Td (attendance_logs) Tj ET
+BT /F1 7.3 Tf 0.278 0.333 0.412 rg 190.00 235.01 Td (QR check-in token timestamps for floor access) Tj ET
+BT /F1 7.5 Tf 0.580 0.639 0.722 rg 556.10 234.85 Td (0) Tj ET
+BT /F1 7.3 Tf 0.392 0.455 0.545 rg 40.00 218.31 Td (Tip: Click 'Load Starter Workspace' on Overview to populate demo clients, plans, memberships, and classes.) Tj ET
+BT /F2 7.8 Tf 0.086 0.639 0.290 rg 40.00 198.92 Td (06) Tj ET
+BT /F2 11.5 Tf 0.059 0.090 0.165 rg 60.00 198.03 Td (Live Ads & Promotions Currently Published) Tj ET
+0.80 w 0.886 0.910 0.941 RG 40.00 192.00 m 572.00 192.00 l S
+0.60 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 154.00 532.00 30.00 re B
+BT /F2 8.4 Tf 0.059 0.090 0.165 rg 50.00 172.45 Td (Save 25% on Recovery & Mobility Kits) Tj ET
+BT /F1 7.2 Tf 0.392 0.455 0.545 rg 50.00 161.38 Td (JET FITNESS Recovery  |  Gear Offer  |  Placement: Hero Banner) Tj ET
+0.60 w 0.941 0.992 0.957 rg 0.733 0.969 0.816 RG 486.00 160.00 76.00 18.00 re B
+BT /F3 7.6 Tf 0.082 0.502 0.239 rg 498.00 166.57 Td (RECOVER25) Tj ET
+0.60 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 119.00 532.00 30.00 re B
+BT /F2 8.4 Tf 0.059 0.090 0.165 rg 50.00 137.45 Td (Clean Protein & Electrolyte Refuel Packs) Tj ET
+BT /F1 7.2 Tf 0.392 0.455 0.545 rg 50.00 126.38 Td (Northwind Nutrition  |  Supplement Partner  |  Placement: Website Grid) Tj ET
+0.60 w 0.941 0.992 0.957 rg 0.733 0.969 0.816 RG 486.00 125.00 76.00 18.00 re B
+BT /F3 7.6 Tf 0.082 0.502 0.239 rg 498.00 131.57 Td (FUEL15) Tj ET
+0.60 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 84.00 532.00 30.00 re B
+BT /F2 8.4 Tf 0.059 0.090 0.165 rg 50.00 102.45 Td (Book a 1-on-1 Form Audit Session) Tj ET
+BT /F1 7.2 Tf 0.392 0.455 0.545 rg 50.00 91.38 Td (JET FITNESS Coaching  |  PT Promo  |  Placement: Client Player + Site) Tj ET
+0.60 w 0.941 0.992 0.957 rg 0.733 0.969 0.816 RG 486.00 90.00 76.00 18.00 re B
+BT /F3 7.6 Tf 0.082 0.502 0.239 rg 498.00 96.57 Td (AUDIT20) Tj ET
+0.60 w 0.886 0.910 0.941 RG 40.00 36.00 m 572.00 36.00 l S
+BT /F1 7.5 Tf 0.392 0.455 0.545 rg 40.00 21.15 Td (JET FITNESS  |  Project Delivery & Platform Summary) Tj ET
+BT /F2 7.5 Tf 0.278 0.333 0.412 rg 529.10 21.15 Td (Page 2 of 3) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 10205 >>
+stream
+0.75 w 0.059 0.090 0.165 rg 0.00 750.00 612.00 42.00 re f
+0.75 w 0.086 0.639 0.290 rg 0.00 747.00 612.00 3.00 re f
+BT /F2 11.5 Tf 1.000 1.000 1.000 rg 40.00 769.03 Td (JET FITNESS) Tj ET
+BT /F1 8.2 Tf 0.796 0.835 0.882 rg 371.59 769.60 Td (API Reference, Hardening Fixes & Handover Links) Tj ET
+BT /F2 7.8 Tf 0.086 0.639 0.290 rg 40.00 725.92 Td (07) Tj ET
+BT /F2 11.5 Tf 0.059 0.090 0.165 rg 60.00 725.03 Td (Backend API Endpoint Groups) Tj ET
+0.80 w 0.886 0.910 0.941 RG 40.00 719.00 m 572.00 719.00 l S
+0.75 w 0.059 0.090 0.165 rg 40.00 693.00 532.00 18.00 re f
+BT /F2 7.4 Tf 1.000 1.000 1.000 rg 48.00 700.23 Td (Group) Tj ET
+BT /F2 7.4 Tf 1.000 1.000 1.000 rg 128.00 700.23 Td (Endpoints) Tj ET
+BT /F2 7.4 Tf 1.000 1.000 1.000 rg 332.00 700.23 Td (Behavior & Protection) Tj ET
+0.40 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 676.00 532.00 17.00 re B
+BT /F2 6.9 Tf 0.086 0.639 0.290 rg 48.00 682.82 Td (Public \(No Auth\)) Tj ET
+BT /F3 6.4 Tf 0.200 0.255 0.333 rg 128.00 683.21 Td (GET /api/public/website) Tj ET
+BT /F1 6.9 Tf 0.278 0.333 0.412 rg 332.00 682.82 Td (Returns club, active ads, plans & classes \(no PII\)) Tj ET
+0.40 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 40.00 659.00 532.00 17.00 re B
+BT /F2 6.9 Tf 0.086 0.639 0.290 rg 48.00 665.82 Td (Public \(No Auth\)) Tj ET
+BT /F3 6.4 Tf 0.200 0.255 0.333 rg 128.00 666.21 Td (POST /api/public/ads/:id/click) Tj ET
+BT /F1 6.9 Tf 0.278 0.333 0.412 rg 332.00 665.82 Td (Increments click counter on active ads) Tj ET
+0.40 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 642.00 532.00 17.00 re B
+BT /F2 6.9 Tf 0.086 0.639 0.290 rg 48.00 648.82 Td (Public \(No Auth\)) Tj ET
+BT /F3 6.4 Tf 0.200 0.255 0.333 rg 128.00 649.21 Td (GET /api/public/ads/media/:file) Tj ET
+BT /F1 6.9 Tf 0.278 0.333 0.412 rg 332.00 648.82 Td (Serves uploaded banner images safely) Tj ET
+0.40 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 40.00 625.00 532.00 17.00 re B
+BT /F2 6.9 Tf 0.059 0.090 0.165 rg 48.00 631.82 Td (Bootstrap) Tj ET
+BT /F3 6.4 Tf 0.200 0.255 0.333 rg 128.00 632.21 Td (GET /api/health, /api/bootstrap) Tj ET
+BT /F1 6.9 Tf 0.278 0.333 0.412 rg 332.00 631.82 Td (Single-call atomic workspace hydration) Tj ET
+0.40 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 608.00 532.00 17.00 re B
+BT /F2 6.9 Tf 0.059 0.090 0.165 rg 48.00 614.82 Td (Auth & RBAC) Tj ET
+BT /F3 6.4 Tf 0.200 0.255 0.333 rg 128.00 615.21 Td (GET /api/roles, PATCH /permissions) Tj ET
+BT /F1 6.9 Tf 0.278 0.333 0.412 rg 332.00 614.82 Td (Reads & edits per-gym permission matrix) Tj ET
+0.40 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 40.00 591.00 532.00 17.00 re B
+BT /F2 6.9 Tf 0.059 0.090 0.165 rg 48.00 597.82 Td (User Roles) Tj ET
+BT /F3 6.4 Tf 0.200 0.255 0.333 rg 128.00 598.21 Td (PATCH /api/users/:id/role, POST /users) Tj ET
+BT /F1 6.9 Tf 0.278 0.333 0.412 rg 332.00 597.82 Td (Assigns roles & adds staff or clients) Tj ET
+0.40 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 574.00 532.00 17.00 re B
+BT /F2 6.9 Tf 0.059 0.090 0.165 rg 48.00 580.82 Td (Videos \(50 MB\)) Tj ET
+BT /F3 6.4 Tf 0.200 0.255 0.333 rg 128.00 581.21 Td (POST /api/videos/upload, /attach-file) Tj ET
+BT /F1 6.9 Tf 0.278 0.333 0.412 rg 332.00 580.82 Td (Multer upload with MIME & ext allowlist) Tj ET
+0.40 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 40.00 557.00 532.00 17.00 re B
+BT /F2 6.9 Tf 0.059 0.090 0.165 rg 48.00 563.82 Td (Streaming) Tj ET
+BT /F3 6.4 Tf 0.200 0.255 0.333 rg 128.00 564.21 Td (GET /api/videos/:id/stream?token=...) Tj ET
+BT /F1 6.9 Tf 0.278 0.333 0.412 rg 332.00 563.82 Td (HMAC-signed HTTP 206 Range streaming) Tj ET
+0.40 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 540.00 532.00 17.00 re B
+BT /F2 6.9 Tf 0.059 0.090 0.165 rg 48.00 546.82 Td (Plans & Assign) Tj ET
+BT /F3 6.4 Tf 0.200 0.255 0.333 rg 128.00 547.21 Td (/api/plans, /api/assignments) Tj ET
+BT /F1 6.9 Tf 0.278 0.333 0.412 rg 332.00 546.82 Td (Transactional plan CRUD & batch assignment) Tj ET
+0.40 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 40.00 523.00 532.00 17.00 re B
+BT /F2 6.9 Tf 0.059 0.090 0.165 rg 48.00 529.82 Td (Set Logging) Tj ET
+BT /F3 6.4 Tf 0.200 0.255 0.333 rg 128.00 530.21 Td (/assignments/:id/logs, DELETE /logs/:id) Tj ET
+BT /F1 6.9 Tf 0.278 0.333 0.412 rg 332.00 529.82 Td (Logs completed sets, weights & notes) Tj ET
+0.40 w 1.000 1.000 1.000 rg 0.886 0.910 0.941 RG 40.00 506.00 532.00 17.00 re B
+BT /F2 6.9 Tf 0.059 0.090 0.165 rg 48.00 512.82 Td (Ads Manager) Tj ET
+BT /F3 6.4 Tf 0.200 0.255 0.333 rg 128.00 513.21 Td (GET/POST/PATCH/DELETE /api/ads) Tj ET
+BT /F1 6.9 Tf 0.278 0.333 0.412 rg 332.00 512.82 Td (Full ad CRUD with banner upload & URL check) Tj ET
+0.40 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 40.00 489.00 532.00 17.00 re B
+BT /F2 6.9 Tf 0.059 0.090 0.165 rg 48.00 495.82 Td (Operations) Tj ET
+BT /F3 6.4 Tf 0.200 0.255 0.333 rg 128.00 496.21 Td (/clients, /subscriptions, /classes, /check-in) Tj ET
+BT /F1 6.9 Tf 0.278 0.333 0.412 rg 332.00 495.82 Td (Roster, billing ledger, classes & QR pass) Tj ET
+BT /F2 7.8 Tf 0.086 0.639 0.290 rg 40.00 468.92 Td (08) Tj ET
+BT /F2 11.5 Tf 0.059 0.090 0.165 rg 60.00 468.03 Td (Key Fixes & Security Hardening Completed) Tj ET
+0.80 w 0.886 0.910 0.941 RG 40.00 462.00 m 572.00 462.00 l S
+BT /F2 9.5 Tf 0.086 0.639 0.290 rg 48.00 446.59 Td (*) Tj ET
+BT /F2 8.4 Tf 0.059 0.090 0.165 rg 59.00 447.45 Td (Fixed Data Fetch & Save Bottleneck) Tj ET
+BT /F1 7.5 Tf 0.278 0.333 0.412 rg 59.00 437.15 Td (Replaced 10 parallel startup fetches with a single atomic /api/bootstrap endpoint, 15s user sync cache,) Tj ET
+BT /F1 7.5 Tf 0.278 0.333 0.412 rg 59.00 426.95 Td (and 20s role matrix cache.) Tj ET
+BT /F2 9.5 Tf 0.086 0.639 0.290 rg 48.00 410.19 Td (*) Tj ET
+BT /F2 8.4 Tf 0.059 0.090 0.165 rg 59.00 411.05 Td (Fixed Video Upload Compatibility) Tj ET
+BT /F1 7.5 Tf 0.278 0.333 0.412 rg 59.00 400.75 Td (Broadened validation to accept both MIME type and filename extension \(MP4, WebM, MOV, M4V, MKV, OGG\) up to) Tj ET
+BT /F1 7.5 Tf 0.278 0.333 0.412 rg 59.00 390.55 Td (50 MB.) Tj ET
+BT /F2 9.5 Tf 0.086 0.639 0.290 rg 48.00 373.79 Td (*) Tj ET
+BT /F2 8.4 Tf 0.059 0.090 0.165 rg 59.00 374.65 Td (Safe Role Switcher & Owner Lockout Guard) Tj ET
+BT /F1 7.5 Tf 0.278 0.333 0.412 rg 59.00 364.35 Td (Sidebar switcher now runs as a safe client-only preview so Admins/Coaches never overwrite their real DB) Tj ET
+BT /F1 7.5 Tf 0.278 0.333 0.412 rg 59.00 354.15 Td (role. Owners remain Admin.) Tj ET
+BT /F2 9.5 Tf 0.086 0.639 0.290 rg 48.00 337.39 Td (*) Tj ET
+BT /F2 8.4 Tf 0.059 0.090 0.165 rg 59.00 338.25 Td (Clean JSON Error Handling) Tj ET
+BT /F1 7.5 Tf 0.278 0.333 0.412 rg 59.00 327.95 Td (Added structured Zod validation feedback and a JSON 404 fallback on unknown /api/* routes instead of) Tj ET
+BT /F1 7.5 Tf 0.278 0.333 0.412 rg 59.00 317.75 Td (returning HTML pages.) Tj ET
+BT /F2 9.5 Tf 0.086 0.639 0.290 rg 48.00 300.99 Td (*) Tj ET
+BT /F2 8.4 Tf 0.059 0.090 0.165 rg 59.00 301.85 Td (Public Ad Link & Upload Security) Tj ET
+BT /F1 7.5 Tf 0.278 0.333 0.412 rg 59.00 291.55 Td (Destination links allow http:// or https:// only \(blocking unsafe schemes\). Banner uploads enforce a 5 MB) Tj ET
+BT /F1 7.5 Tf 0.278 0.333 0.412 rg 59.00 281.35 Td (limit and safe paths.) Tj ET
+BT /F2 9.5 Tf 0.086 0.639 0.290 rg 48.00 264.59 Td (*) Tj ET
+BT /F2 8.4 Tf 0.059 0.090 0.165 rg 59.00 265.45 Td (JET FITNESS Rebrand & Role-Aware Login) Tj ET
+BT /F1 7.5 Tf 0.278 0.333 0.412 rg 59.00 255.15 Td (Rebranded database, API, metadata, website, and workspace to JET FITNESS with About Us, Services, and) Tj ET
+BT /F1 7.5 Tf 0.278 0.333 0.412 rg 59.00 244.95 Td (Client/Coach/Admin login.) Tj ET
+BT /F2 7.8 Tf 0.086 0.639 0.290 rg 40.00 219.52 Td (09) Tj ET
+BT /F2 11.5 Tf 0.059 0.090 0.165 rg 60.00 218.63 Td (Live Access Links & Recommended Next Steps) Tj ET
+0.80 w 0.886 0.910 0.941 RG 40.00 212.60 m 572.00 212.60 l S
+0.65 w 0.973 0.980 0.988 rg 0.886 0.910 0.941 RG 40.00 152.60 532.00 52.00 re B
+BT /F2 7.6 Tf 0.059 0.090 0.165 rg 50.00 190.67 Td (Development Preview:) Tj ET
+BT /F3 7.1 Tf 0.086 0.639 0.290 rg 156.00 191.06 Td (https://ais-dev-6qffupcphutkhuygowrzxt-285547167904.europe-west2.run.app) Tj ET
+BT /F2 7.6 Tf 0.059 0.090 0.165 rg 50.00 176.67 Td (Shared Preview:) Tj ET
+BT /F3 7.1 Tf 0.086 0.639 0.290 rg 156.00 177.06 Td (https://ais-pre-6qffupcphutkhuygowrzxt-285547167904.europe-west2.run.app) Tj ET
+BT /F2 7.6 Tf 0.059 0.090 0.165 rg 50.00 162.67 Td (Direct Website URL:) Tj ET
+BT /F3 7.1 Tf 0.200 0.255 0.333 rg 156.00 163.06 Td (Add  /?view=website  to either URL above \(viewable without signing in\)) Tj ET
+BT /F2 8.4 Tf 0.059 0.090 0.165 rg 40.00 134.05 Td (Recommended Next Steps:) Tj ET
+BT /F2 8.5 Tf 0.086 0.639 0.290 rg 48.00 120.97 Td (*) Tj ET
+BT /F1 7.8 Tf 0.200 0.255 0.333 rg 59.00 121.52 Td (Click 'Load Starter Workspace' on the Overview tab to populate demo clients, plans, memberships, and classes.) Tj ET
+BT /F2 8.5 Tf 0.086 0.639 0.290 rg 48.00 108.47 Td (*) Tj ET
+BT /F1 7.8 Tf 0.200 0.255 0.333 rg 59.00 109.02 Td (Upload additional exercise form clips in Video Library and attach them inside your workout plans.) Tj ET
+BT /F2 8.5 Tf 0.086 0.639 0.290 rg 48.00 95.97 Td (*) Tj ET
+BT /F1 7.8 Tf 0.200 0.255 0.333 rg 59.00 96.52 Td (Replace starter ads in Ads & Offers with real local sponsors, nutrition partners, and seasonal promotions.) Tj ET
+BT /F2 8.5 Tf 0.086 0.639 0.290 rg 48.00 83.47 Td (*) Tj ET
+BT /F1 7.8 Tf 0.200 0.255 0.333 rg 59.00 84.02 Td (Connect Stripe or PayPal webhooks when ready to automate live membership subscription billing.) Tj ET
+BT /F2 8.5 Tf 0.086 0.639 0.290 rg 48.00 70.97 Td (*) Tj ET
+BT /F1 7.8 Tf 0.200 0.255 0.333 rg 59.00 71.52 Td (Invite coaches and staff via Roles & Access and tailor permissions per role as the club grows.) Tj ET
+0.70 w 0.941 0.992 0.957 rg 0.733 0.969 0.816 RG 40.00 29.10 532.00 26.00 re B
+BT /F2 7.4 Tf 0.082 0.502 0.239 rg 52.00 40.33 Td (Verification Status:  TypeScript lint passed \(tsc --noEmit\)  |  Production build succeeded  |  All live API & DB checks passed.) Tj ET
+0.60 w 0.886 0.910 0.941 RG 40.00 36.00 m 572.00 36.00 l S
+BT /F1 7.5 Tf 0.392 0.455 0.545 rg 40.00 21.15 Td (JET FITNESS  |  Project Delivery & Platform Summary) Tj ET
+BT /F2 7.5 Tf 0.278 0.333 0.412 rg 529.10 21.15 Td (Page 3 of 3) Tj ET
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000134 00000 n 
+0000000231 00000 n 
+0000000333 00000 n 
+0000000428 00000 n 
+0000000574 00000 n 
+0000010482 00000 n 
+0000010628 00000 n 
+0000023337 00000 n 
+0000023485 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+33744
+%%EOF
